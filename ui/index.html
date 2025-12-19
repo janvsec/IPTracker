@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IP Tracker</title>
+
+</head>
+<body>
+<link rel="stylesheet" href="index.css">
+<div class="app">
+    <h1>IP Tracker</h1>
+    
+    <div class="input-group">
+        <input id="ip" type="text" placeholder="Enter IP address (e.g., 8.8.8.8)">
+    </div>
+    
+    <button id="btn">Lookup IP Address</button>
+    
+    <div id="error" class="error"></div>
+    
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Fetching IP data...</p>
+    </div>
+    
+    <div class="result-wrapper" id="resultWrapper">
+        <div class="result-header" id="resultHeader">
+            <div class="result-title">IP Information</div>
+            <div class="toggle-btn" id="toggleBtn">
+                <div class="toggle-icon">▼</div>
+            </div>
+        </div>
+        <div class="result-content" id="resultContent"></div>
+    </div>
+    
+    <div class="footer">janvsec</div>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
